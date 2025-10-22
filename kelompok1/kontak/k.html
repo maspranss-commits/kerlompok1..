@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Form Kontak</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f0d8;
+      padding: 50px;
+    }
+    form {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      max-width: 400px;
+      margin: auto;
+    }
+    input, textarea, button {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background: goldenrod;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover {
+      background: gold;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">Form Kontak</h2>
+
+  <form action="proses_kontak.php" method="post">
+    <label>Nama:</label>
+    <input type="text" name="nama" required>
+
+    <label>Email:</label>
+    <input type="email" name="email" required>
+
+    <label>Pesan:</label>
+    <textarea name="pesan" rows="5" required></textarea>
+
+    <button type="submit">Kirim</button>
+  </form>
+</body>
+</html>

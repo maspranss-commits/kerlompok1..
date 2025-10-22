@@ -1,0 +1,175 @@
+/* ===========================================================
+   style.css - Tema Emas Elegan Premium + Background Gambar
+   =========================================================== */
+
+   :root {
+    --gold: #d4af37;
+    --gold-light: #caa322;
+    --gold-dark: #b98a1e;
+    --dark-bg: #1a1a1a;
+    --text-main: #2c2c2c;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* ======================= BODY ======================= */
+  body {
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: url("https://images.unsplash.com/photo-1595433707802-6c9fdd1e4f13?auto=format&fit=crop&w=1500&q=80")
+      no-repeat center center fixed;
+    background-size: cover;
+    background-attachment: fixed;
+    color: var(--text-main);
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+  }
+  
+  /* Lapisan semi-transparan di seluruh halaman agar teks tetap jelas */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(222, 223, 160, 0.9);
+    z-index: -1;
+  }
+  
+  /* ======================= NAVBAR ======================= */
+  .navbar {
+    background-color: rgba(177, 174, 12, 0.9) !important;
+    backdrop-filter: blur(6px);
+    border-bottom: 2px solid var(--gold);
+    box-shadow: var(--shadow);
+  }
+  
+  .navbar-brand,
+  .navbar-nav .nav-link {
+    color: var(--text-main) !important;
+    font-weight: 500;
+  }
+  
+  .navbar-nav .nav-link:hover,
+  .navbar-nav .nav-link.active {
+    color: var(--gold) !important;
+    text-shadow: 0 0 4px rgba(204, 162, 23, 0.4);
+  }
+  
+  /* ======================= HERO ======================= */
+  .hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+      url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+    color: rgb(186, 17, 17);
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  }
+  
+  .hero h1 {
+    color: var(--gold-light);
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  
+  .hero p.lead {
+    font-weight: 500;
+    color: #f8f8f8;
+  }
+  
+  /* ======================= BUTTONS ======================= */
+  .btn-gold {
+    background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+    color: #fff;
+    border: none;
+    box-shadow: 0 4px 10px rgba(212, 175, 55, 0.4);
+    transition: all 0.3s ease;
+  }
+  .btn-gold:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(135deg, var(--gold-light), var(--gold));
+    color: var(--text-main);
+    box-shadow: 0 6px 14px rgba(212, 175, 55, 0.6);
+  }
+  
+  .btn-outline-gold {
+    border: 2px solid var(--gold);
+    color: var(--gold);
+    background-color: transparent;
+    transition: all 0.3s ease;
+  }
+  .btn-outline-gold:hover {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: rgb(195, 223, 39);
+    box-shadow: 0 4px 10px rgba(212, 175, 55, 0.5);
+  }
+  
+  /* ======================= SECTION ======================= */
+  section {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    padding: 2.2rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  }
+  main h1, main h2, main h3 {
+    color: var(--gold-dark);
+    font-weight: 700;
+    border-left: 5px solid var(--gold);
+    padding-left: 12px;
+  }
+  
+  /* ======================= TABLE ======================= */
+  .table thead {
+    background: linear-gradient(90deg, var(--gold-dark), var(--gold));
+    color: white;
+  }
+  .table tbody tr:hover {
+    background-color: #fff9e6;
+  }
+  
+  /* ======================= CARD ======================= */
+  .card {
+    border: none;
+    box-shadow: var(--shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  }
+  .card-title {
+    color: var(--gold-dark);
+    font-weight: 600;
+  }
+  
+  /* ======================= FOOTER ======================= */
+  .site-footer {
+    background: linear-gradient(180deg, #222, #111);
+    color: #eee;
+    border-top: 4px solid var(--gold-dark);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  }
+  .site-footer a {
+    color: var(--gold);
+    text-decoration: none;
+    transition: all 0.3s ease;
+  }
+  .site-footer a:hover {
+    color: var(--gold-light);
+    text-shadow: 0 0 8px rgba(245, 228, 167, 0.6);
+    text-decoration: underline;
+  }
+  
+  /* ======================= RESPONSIVE ======================= */
+  @media (max-width: 767px) {
+    .hero .display-5 {
+      font-size: 1.6rem;
+    }
+    section {
+      padding: 1.4rem;
+    }
+  }
+  
